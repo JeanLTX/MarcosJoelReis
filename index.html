@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MARCOS JOEL REIS | Food Photographer</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#412d00",
+                        "on-primary-fixed": "#261900",
+                        "inverse-on-surface": "#313030",
+                        "inverse-primary": "#775a19",
+                        "tertiary-fixed-dim": "#ffb598",
+                        "surface-variant": "#353534",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#370e00",
+                        "secondary": "#d1c4b8",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-low": "#1c1b1b",
+                        "surface": "#131313",
+                        "on-error": "#690005",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-fixed-dim": "#d1c4b8",
+                        "on-surface": "#e5e2e1",
+                        "on-background": "#e5e2e1",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "tertiary-container": "#e5906e",
+                        "background": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-container": "#4e3700",
+                        "primary-container": "#c5a059",
+                        "primary-fixed": "#ffdea5",
+                        "on-secondary-fixed": "#211a13",
+                        "surface-container-highest": "#353534",
+                        "outline": "#9a8f80",
+                        "surface-bright": "#393939",
+                        "on-secondary-fixed-variant": "#4e453c",
+                        "on-secondary-container": "#bfb3a7",
+                        "primary": "#e9c176",
+                        "on-tertiary-fixed-variant": "#73351a",
+                        "secondary-fixed": "#eee0d3",
+                        "error-container": "#93000a",
+                        "on-secondary": "#372f27",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary-container": "#4e453c",
+                        "surface-tint": "#e9c176",
+                        "on-tertiary-container": "#642a0f",
+                        "on-tertiary": "#561f06",
+                        "primary-fixed-dim": "#e9c176",
+                        "outline-variant": "#4e4639",
+                        "on-surface-variant": "#d1c5b4",
+                        "tertiary-fixed": "#ffdbce",
+                        "surface-container": "#201f1f",
+                        "tertiary": "#ffb598"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .serif-display {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface">
+    <!-- TopNavBar - Rendered from JSON -->
+    <nav id="main-nav"
+        class="fixed top-8 left-1/2 -translate-x-1/2 z-50 flex justify-between items-center px-4 md:px-6 py-3 w-[95%] md:w-auto md:min-w-[800px] border border-outline-variant/30 bg-[#131313]/60 backdrop-blur-xl rounded-full transition-all duration-500 opacity-0 -translate-y-full pointer-events-none shadow-2xl">
+        <!-- Logo -->
+        <div class="flex items-center text-on-surface ml-2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" fill="currentColor" />
+            </svg>
+        </div>
+
+        <!-- Links -->
+        <div class="hidden md:flex gap-8 items-center mx-10">
+            <a href="#hero"
+                class="nav-link text-primary transition-colors text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] font-semibold relative">Início</a>
+            <a href="#testimonials"
+                class="nav-link text-secondary hover:text-primary transition-colors text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] font-semibold relative">Depoimentos</a>
+            <a href="#portfolio"
+                class="nav-link text-secondary hover:text-primary transition-colors text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] font-semibold relative">Portfólio</a>
+            <a href="#services"
+                class="nav-link text-secondary hover:text-primary transition-colors text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] font-semibold relative">Serviços</a>
+            <a href="#course"
+                class="nav-link text-secondary hover:text-primary transition-colors text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] font-semibold relative">FAQ</a>
+        </div>
+
+        <!-- Right Buttons -->
+        <div class="flex items-center gap-4 md:gap-6">
+            <div
+                class="hidden md:flex items-center gap-1 text-[10px] sm:text-xs font-['Manrope'] uppercase tracking-[0.2em] text-secondary cursor-pointer hover:text-primary font-semibold transition-colors">
+                BR <span class="material-symbols-outlined text-[14px]" style="font-size: 14px;"
+                    data-icon="expand_more">expand_more</span>
+            </div>
+            <a href="#contact"
+                class="bg-surface-container hover:bg-primary text-secondary hover:text-on-primary border border-outline-variant/40 hover:border-primary px-6 py-2.5 rounded-full font-['Manrope'] text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] transition-all duration-300">
+                Contato
+            </a>
+            <span class="material-symbols-outlined block md:hidden text-secondary cursor-pointer"
+                data-icon="menu">menu</span>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header id="hero" class="relative h-screen w-full flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-1000"
+                data-alt="close-up of gourmet steak dish on dark plate with moody dramatic side lighting and fine texture"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9X7rBS1q4yeMitd1GMkg2QzQsxNk9A0Moq27ID8sXdikCHuUOT9ijluYI6q3z1eWeDgPULtC1_oawMqiNerSmWAl15FPcfZmb4z_cUkqfLzkQbyfOas6yh98o0NEgUJ1hmcp5nZ6Cz8Qbfhh30iU856mDAMR9zCGXsO3Qt96XA2AqsFnvmHLo6cgZLmTyv_lgLvhMFmgNvvyyvdrmxmsDVIL-PSz4mlssCESSyOpqQTHVZtoDujnym1hJL-ZNeWfsDxs_D8lkBg" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+        </div>
+        <div class="relative z-10 px-6 md:px-24 max-w-4xl">
+            <h2 class="text-[#e9c176] tracking-[0.3em] uppercase text-sm mb-4 font-body font-light">Fotógrafo de
+                Alimentos</h2>
+            <h1 class="serif-display text-5xl md:text-8xl font-bold mb-6 leading-tight">Marcos Joel Reis</h1>
+            <p class="text-secondary text-lg md:text-xl max-w-xl mb-10 font-light leading-relaxed">Transformo alimentos
+                em imagens que vendem. Fotografia autoral para quem busca excelência visual e resultados comerciais.</p>
+            <div class="flex flex-col md:flex-row gap-6">
+                <a class="bg-primary hover:bg-primary-container text-on-primary px-10 py-5 font-bold uppercase tracking-widest text-sm transition-all duration-500 text-center"
+                    href="#portfolio">
+                    Ver Portfolio
+                </a>
+                <a class="border border-outline-variant hover:bg-surface-bright text-secondary px-10 py-5 font-bold uppercase tracking-widest text-sm transition-all duration-500 text-center"
+                    href="#course">
+                    Conheça o Curso
+                </a>
+            </div>
+        </div>
+    </header>
+    <!-- About Section -->
+    <section class="py-32 px-6 md:px-24 bg-surface-container-low">
+        <div class="grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h3 class="serif-display text-4xl mb-8 text-primary">A Arte do Resultado</h3>
+                <p class="text-secondary text-lg leading-relaxed mb-6 font-light">
+                    Sou Marcos Joel Reis, e minha missão é capturar a alma da gastronomia através de lentes precisas.
+                    Mais do que fotografia, entrego ferramentas de desejo para marcas que não aceitam o comum.
+                </p>
+                <p class="text-secondary text-lg leading-relaxed font-light">
+                    Com um olhar voltado para o mercado de luxo e editorial, cada composição é planejada para destacar
+                    texturas, cores e a essência do que torna seu produto único no mercado.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+                    <img class="w-full h-full object-cover grayscale opacity-80" alt="Marcos Joel - Portrait"
+                        src="./assets/marcos.png" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section (Asymmetrical Grid) -->
+    <section class="py-32 px-6 md:px-24 bg-background" id="portfolio">
+        <div class="mb-24 text-center">
+            <h2 class="serif-display text-5xl md:text-6xl text-on-surface mb-4">Galeria Editorial</h2>
+            <div class="w-24 h-px bg-primary mx-auto opacity-40"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12">
+            <!-- Asymmetrical Layout -->
+            <div class="md:col-span-8 aspect-[16/9] overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    alt="Food Photography 1" src="./assets/maros1.png" />
+            </div>
+            <div class="md:col-span-4 aspect-[3/4] overflow-hidden group md:-mt-24">
+                <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    alt="Food Photography 2" src="./assets/marcos2.png" />
+            </div>
+            <div class="md:col-span-4 aspect-[1/1] overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    alt="Food Photography 3" src="./assets/marcos3.png" />
+            </div>
+            <div class="md:col-span-4 aspect-[1/1] overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    alt="Food Photography 4" src="./assets/marcos4.png" />
+            </div>
+            <div class="md:col-span-4 aspect-[1/1] overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    alt="Food Photography 5" src="./assets/marcos5.png" />
+            </div>
+        </div>
+        <div class="mt-24 text-center">
+            <a class="inline-flex items-center gap-4 bg-primary text-on-primary px-12 py-6 font-bold uppercase tracking-[0.2em] text-sm hover:opacity-90 transition-all"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="chat">chat</span>
+                Solicitar Orçamento
+            </a>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="py-32 px-6 md:px-24 bg-surface-container-low" id="services">
+        <div class="grid md:grid-cols-3 gap-12">
+            <!-- Card 1 -->
+            <div
+                class="p-10 border border-outline-variant/30 bg-surface-container hover:bg-surface-bright transition-all duration-500">
+                <span class="material-symbols-outlined text-primary text-4xl mb-8"
+                    data-icon="restaurant">restaurant</span>
+                <h4 class="serif-display text-2xl mb-4 text-on-surface">Fotografia para Restaurantes</h4>
+                <p class="text-secondary/70 font-light text-sm leading-relaxed">Captura da atmosfera e pratos que
+                    traduzem a identidade gastronômica do seu estabelecimento.</p>
+            </div>
+            <!-- Card 2 -->
+            <div
+                class="p-10 border border-outline-variant/30 bg-surface-container hover:bg-surface-bright transition-all duration-500">
+                <span class="material-symbols-outlined text-primary text-4xl mb-8"
+                    data-icon="package_2">package_2</span>
+                <h4 class="serif-display text-2xl mb-4 text-on-surface">Marcas e Embalagens</h4>
+                <p class="text-secondary/70 font-light text-sm leading-relaxed">Imagens de estúdio com foco em texturas
+                    e detalhes para campanhas publicitárias e embalagens.</p>
+            </div>
+            <!-- Card 3 -->
+            <div
+                class="p-10 border border-outline-variant/30 bg-surface-container hover:bg-surface-bright transition-all duration-500">
+                <span class="material-symbols-outlined text-primary text-4xl mb-8"
+                    data-icon="photo_camera">photo_camera</span>
+                <h4 class="serif-display text-2xl mb-4 text-on-surface">Redes Sociais e Cardápios</h4>
+                <p class="text-secondary/70 font-light text-sm leading-relaxed">Produção de conteúdo visual dinâmico e
+                    estético para fortalecer sua presença digital diariamente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-32 px-6 md:px-24 bg-background relative overflow-hidden" id="testimonials">
+        <div class="mb-24 text-center relative z-10">
+            <span class="text-tertiary uppercase tracking-[0.4em] text-xs font-bold mb-6 block">EXPERIÊNCIAS</span>
+            <h2 class="serif-display text-4xl md:text-6xl text-on-surface mb-8">Nossos Clientes</h2>
+            <div class="w-24 h-px bg-primary mx-auto opacity-40"></div>
+        </div>
+        <!-- JS will inject cards here -->
+        <div class="relative w-full h-[450px] md:h-[400px] flex items-center justify-center z-10"
+            id="testimonial-cards"></div>
+        <div class="flex gap-4 justify-center mt-12 z-10 relative" id="testimonial-pagination"></div>
+    </section>
+
+    <!-- Course Section -->
+    <section class="relative py-40 px-6 overflow-hidden" id="course">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-[#0e0e0e] opacity-95"></div>
+            <img class="w-full h-full object-cover opacity-20" alt="Course Background" src="./assets/marcos7.png" />
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <span class="text-tertiary uppercase tracking-[0.4em] text-xs font-bold mb-6 block">Masterclass</span>
+            <h2 class="serif-display text-4xl md:text-6xl mb-8 leading-tight">Aprenda fotografia de alimentos do zero
+            </h2>
+            <p class="text-secondary/80 text-lg mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+                Domine as técnicas de iluminação, composição e edição que transformam pratos comuns em obras de arte
+                visual. Um curso prático e direto ao ponto.
+            </p>
+            <a class="inline-block border-2 border-primary text-primary px-12 py-5 font-bold uppercase tracking-widest text-sm hover:bg-primary hover:text-on-primary transition-all duration-500"
+                href="#">
+                Quero conhecer o curso
+            </a>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-32 px-6 md:px-24 bg-surface" id="contact">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-24">
+                <div>
+                    <h2 class="serif-display text-5xl mb-8">Vamos criar algo extraordinário?</h2>
+                    <p class="text-secondary font-light text-lg">Entre em contato para orçamentos ou parcerias.
+                        Atendimento personalizado para cada projeto.</p>
+                </div>
+                <div class="flex flex-col gap-12 justify-center">
+                    <a class="group flex items-center gap-6 border-b border-outline-variant pb-6 hover:border-primary transition-all"
+                        href="mailto:contato@marcosjoel.com">
+                        <span class="material-symbols-outlined text-primary text-3xl" data-icon="mail">mail</span>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest text-secondary/50 mb-1">E-mail</p>
+                            <p class="text-xl font-body">contato@marcosjoel.com</p>
+                        </div>
+                    </a>
+                    <a class="group flex items-center gap-6 border-b border-outline-variant pb-6 hover:border-primary transition-all"
+                        href="https://wa.me/5516992640814" target="_blank" rel="noopener noreferrer">
+                        <span class="material-symbols-outlined text-primary text-3xl" data-icon="call">call</span>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest text-secondary/50 mb-1">WhatsApp</p>
+                            <p class="text-xl font-body">(16) 99264-0814</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer - Rendered from JSON -->
+    <footer
+        class="bg-[#131313] w-full border-t border-white/5 flex flex-col md:flex-row justify-between items-center px-6 md:px-12 py-10 w-full">
+        <div class="text-[#d1c4b8]/50 font-['Manrope'] text-[10px] tracking-[0.15em] uppercase mb-8 md:mb-0">
+            © 2024 MARCOS JOEL REIS. ALL RIGHTS RESERVED.
+        </div>
+        <div class="flex gap-10">
+            <a class="text-[#d1c4b8]/50 hover:text-[#e9c176] transition-opacity duration-300 font-['Manrope'] text-[10px] tracking-[0.15em] uppercase"
+                href="#">Instagram</a>
+            <a class="text-[#d1c4b8]/50 hover:text-[#e9c176] transition-opacity duration-300 font-['Manrope'] text-[10px] tracking-[0.15em] uppercase"
+                href="#">LinkedIn</a>
+            <a class="text-[#d1c4b8]/50 hover:text-[#e9c176] transition-opacity duration-300 font-['Manrope'] text-[10px] tracking-[0.15em] uppercase"
+                href="#">Behance</a>
+            <a class="text-[#d1c4b8]/50 hover:text-[#e9c176] transition-opacity duration-300 font-['Manrope'] text-[10px] tracking-[0.15em] uppercase"
+                href="#">Privacy</a>
+        </div>
+    </footer>
+
+    <script>
+        const testimonials = [
+            {
+                name: 'Sarah Mitchell',
+                role: 'VP de Operações, TechFood',
+                quote: "O trabalho do Marcos transformou completamente o nosso cardápio. As fotos trouxeram um nível de sofisticação que aumentou nossas vendas em questão de semanas. Melhor investimento do ano.",
+                initials: 'SM',
+                tags: [{ text: 'DESTAQUE', type: 'featured' }, { text: 'Restaurante', type: 'default' }],
+            },
+            {
+                name: 'Marcus Chen',
+                role: 'Proprietário, Café Gourmet',
+                quote: "As texturas e as cores capturadas são impressionantes. O ensaio fotográfico elevou por completo o posicionamento da nossa marca nas redes sociais. Muito profissional e rápido.",
+                initials: 'MC',
+                tags: [{ text: 'Startup', type: 'default' }, { text: 'Redes Sociais', type: 'default' }],
+            },
+            {
+                name: 'Alex Rodriguez',
+                role: 'Chef Executivo, Alta Gastronomia',
+                quote: "Incrível! O portfólio editorial criado para o nosso novo menu trouxe um nível de riqueza visual surreal. A luz, a sombra, o contraste... simplesmente genial.",
+                initials: 'AR',
+                tags: [{ text: 'Editorial', type: 'default' }, { text: 'Crescimento', type: 'featured' }],
+            },
+            {
+                name: 'Emily Johnson',
+                role: 'Marketing, Innovate Food Inc.',
+                quote: "Visão incrível e estética perfeita. A precisão na captura de pequenos detalhes nos pratos nos posicionou muito à frente no mercado de alto padrão.",
+                initials: 'EJ',
+                tags: [{ text: 'Publicidade', type: 'default' }, { text: 'Luxo', type: 'featured' }],
+            }
+        ];
+
+        const totalCards = testimonials.length;
+        const visibleBehind = 2;
+        let activeIndex = 0;
+        let isDragging = false;
+        let startX = 0;
+        let dragOffset = 0;
+
+        function renderTestimonials() {
+            const container = document.getElementById('testimonial-cards');
+            const pagination = document.getElementById('testimonial-pagination');
+            if (!container) return;
+
+            container.innerHTML = testimonials.map((t, index) => {
+                const isFeatured = t.tags.some(tag => tag.type === 'featured');
+                const border = isFeatured ? 'border-primary/30' : 'border-outline-variant/30';
+                return `
+      <div class="test-card absolute mx-auto w-[90%] md:w-full max-w-xl bg-surface-container/80 backdrop-blur-xl border ${border} p-8 flex flex-col gap-6 cursor-grab shadow-2xl" data-index="${index}">
+        <div class="flex items-start justify-between">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 flex-shrink-0 bg-gradient-to-br from-surface-container-high to-surface-container-low flex items-center justify-center text-primary font-bold font-body border border-outline-variant/50">
+              ${t.initials}
+            </div>
+            <div>
+              <h3 class="text-on-surface font-semibold text-lg font-body">${t.name}</h3>
+              <p class="text-secondary/70 text-sm font-light mt-1">${t.role}</p>
+            </div>
+          </div>
+        </div>
+        <blockquote class="text-on-surface/90 leading-relaxed text-lg font-light italic">
+          "${t.quote}"
+        </blockquote>
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/20">
+          ${t.tags.map(tag => `
+            <span class="text-[10px] uppercase tracking-widest px-2 py-1 ${tag.type === 'featured' ? 'bg-primary/20 text-primary border border-primary/30' : 'bg-surface-bright text-secondary border border-outline-variant/20'}">
+              ${tag.text}
+            </span>
+          `).join('')}
+        </div>
+      </div>
+    `;
+            }).join('');
+
+            pagination.innerHTML = testimonials.map((_, index) => `
+    <button class="pag-dot w-2.5 h-2.5 rounded-full transition-all duration-300" data-index="${index}"></button>
+  `).join('');
+
+            updateStyles();
+            attachEvents();
+        }
+
+        function updateStyles(animate = true) {
+            const cards = document.querySelectorAll('.test-card');
+            cards.forEach((card, index) => {
+                const displayOrder = (index - activeIndex + totalCards) % totalCards;
+
+                if (!animate && index === activeIndex) {
+                    card.style.transition = 'none';
+                    card.style.cursor = 'grabbing';
+                } else {
+                    card.style.transition = 'transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.4s ease';
+                    card.style.cursor = displayOrder === 0 ? 'grab' : 'auto';
+                }
+
+                if (displayOrder === 0) {
+                    card.style.transform = `translateX(${dragOffset}px)`;
+                    card.style.opacity = 1;
+                    card.style.zIndex = totalCards;
+                    card.classList.remove('pointer-events-none');
+                } else if (displayOrder <= visibleBehind) {
+                    const scale = 1 - 0.05 * displayOrder;
+                    const translateY = -1.5 * displayOrder;
+                    card.style.transform = `scale(${scale}) translateY(${translateY}rem)`;
+                    card.style.opacity = 1 - 0.2 * displayOrder;
+                    card.style.zIndex = totalCards - displayOrder;
+                    card.classList.add('pointer-events-none');
+                } else {
+                    card.style.transform = 'scale(0.8) translateY(2rem)';
+                    card.style.opacity = 0;
+                    card.style.zIndex = 0;
+                    card.classList.add('pointer-events-none');
+                }
+            });
+
+            document.querySelectorAll('.pag-dot').forEach((dot, index) => {
+                if (index === activeIndex) {
+                    dot.className = 'pag-dot w-2.5 h-2.5 rounded-full transition-all duration-300 bg-primary scale-125';
+                } else {
+                    dot.className = 'pag-dot w-2.5 h-2.5 rounded-full transition-all duration-300 bg-outline-variant/30 hover:bg-outline-variant cursor-pointer';
+                }
+            });
+        }
+
+        function attachEvents() {
+            const container = document.getElementById('testimonial-cards');
+
+            const downData = (e) => {
+                isDragging = true;
+                startX = e.touches ? e.touches[0].clientX : e.clientX;
+                dragOffset = 0;
+            };
+
+            const moveData = (e) => {
+                if (!isDragging) return;
+                const currentX = e.touches ? e.touches[0].clientX : e.clientX;
+                dragOffset = currentX - startX;
+                updateStyles(false);
+            };
+
+            const upData = () => {
+                if (!isDragging) return;
+                isDragging = false;
+                if (Math.abs(dragOffset) > 50) {
+                    if (dragOffset > 0) activeIndex = (activeIndex - 1 + totalCards) % totalCards;
+                    else activeIndex = (activeIndex + 1) % totalCards;
+                }
+                dragOffset = 0;
+                updateStyles(true);
+            };
+
+            container.addEventListener('mousedown', downData);
+            container.addEventListener('touchstart', downData, { passive: true });
+            window.addEventListener('mousemove', moveData);
+            window.addEventListener('touchmove', moveData, { passive: true });
+            window.addEventListener('mouseup', upData);
+            window.addEventListener('touchend', upData);
+
+            document.querySelectorAll('.pag-dot').forEach(dot => {
+                dot.addEventListener('click', (e) => {
+                    activeIndex = parseInt(e.target.dataset.index);
+                    dragOffset = 0;
+                    updateStyles(true);
+                });
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTestimonials();
+
+            const nav = document.getElementById('main-nav');
+            const sections = document.querySelectorAll('header[id], section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            window.addEventListener('scroll', () => {
+                // 1. Mostrar Navbar apenas quando rolar a tela (> 80px)
+                if (window.scrollY > 80) {
+                    nav.classList.remove('opacity-0', '-translate-y-full', 'pointer-events-none');
+                } else {
+                    nav.classList.add('opacity-0', '-translate-y-full', 'pointer-events-none');
+                }
+
+                // 2. Animação Onde Estou (ScrollSpy)
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    // offset da tela pra detecção de elemento ativo
+                    if (window.scrollY >= (sectionTop - sectionHeight / 3)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-primary');
+                    link.classList.add('text-secondary');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.add('text-primary');
+                        link.classList.remove('text-secondary');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
